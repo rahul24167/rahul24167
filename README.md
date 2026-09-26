@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **Node.js, React,**
 
-- 📫 How to reach me **https://x.com/RahulCh24880330**
+- 📫 How to reach me **https://x.com/rahul10xtwt**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/17Dcf7s7nHk0w8N6iDOsZ8hqfgIdTMFmb/view](https://drive.google.com/file/d/17Dcf7s7nHk0w8N6iDOsZ8hqfgIdTMFmb/view)
 
