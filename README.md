@@ -13,7 +13,7 @@
 
 - 📫 How to reach me **https://x.com/rahul10xtwt**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/17Dcf7s7nHk0w8N6iDOsZ8hqfgIdTMFmb/view](https://drive.google.com/file/d/17Dcf7s7nHk0w8N6iDOsZ8hqfgIdTMFmb/view)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1YMEHsrEIbRfOdgCsVyoOH3yd0QR8WA-P/view?usp=sharing](https://drive.google.com/file/d/1YMEHsrEIbRfOdgCsVyoOH3yd0QR8WA-P/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
