@@ -21,14 +21,14 @@ I build reliable backend systems, third-party integrations, and workflow automat
 - **Real-Time & Async Backends** — Decoupled services with `Redis Streams`, `WebSockets`, and `Docker`.
 
 ### Currently
-- **Junior Software Engineer @ [ENTNT](https://www.entnt.in/)** — Backend development with C#, ASP.NET Core, EF Core, SQL Server, React, Angular, and Linux (integrations, webhooks, scheduling systems, and networking/captive portals). Built the [**ENTNT landing page**](https://www.entnt.in/) and contributed to [**Kiwi Ortho**](https://kiwiortho.com/) ([Demo / Media](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link)), integrating Dental Monitoring and Open Dental via REST APIs and webhooks plus a QR-code patient photo capture flow.
+- **Junior Software Engineer @ [ENTNT](https://www.entnt.in/)** — Backend development with C#, ASP.NET Core, EF Core, SQL Server, React, Angular, and Linux (integrations, webhooks, scheduling systems, and networking/captive portals). Built the [**ENTNT landing page**](https://www.entnt.in/) and contributed to [**Kiwi Ortho**](https://kiwiortho.com/) ([Demo Video](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link)), integrating Dental Monitoring and Open Dental via REST APIs and webhooks plus a QR-code patient photo capture flow.
 - **Available for part-time freelance projects** — Tightly scoped API/webhook integrations, `n8n` automations, and backend fixes.
 
 ### Selected Projects
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**poker-stream**](https://github.com/rahul24167/poker-stream) · [Live](https://poker-stream.onrender.com/) | Multi-camera poker hole-card detection & OBS broadcast overlay web app with client-side BYOK AI vision; built for Harkirat Singh (100xSchool) | TypeScript, Express, Vite, Vitest, Docker |
-| [**Kiwi Ortho**](https://kiwiortho.com/) · [Demo / Media](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link) | Ortho-Ops patient management platform — backend REST/webhook integrations (Dental Monitoring, Open Dental) and QR-code patient photo capture workflow (at ENTNT) | C#, ASP.NET Core, EF Core, SQL Server |
+| [**Kiwi Ortho**](https://kiwiortho.com/) · [Demo Video](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link) | Ortho-Ops patient management platform — backend REST/webhook integrations (Dental Monitoring, Open Dental) and QR-code patient photo capture workflow (at ENTNT) | C#, ASP.NET Core, EF Core, SQL Server |
 | [**ENTNT.in**](https://www.entnt.in/) | Company landing page showcasing ENTNT's remote teams, software, AI & automation, and maritime services | Frontend / Web |
 | [**perpetual-futures**](https://github.com/rahul24167/perpetual-futures) | Decoupled trading backend and order-matching engine | TypeScript, Node.js, Redis Streams, WebSockets, Prisma, PostgreSQL |
 | [**pridiction-market**](https://github.com/rahul24167/pridiction-market) | YES/NO prediction market with order book and admin resolution | Next.js, TypeScript, Auth.js, Prisma, PostgreSQL |
